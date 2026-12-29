@@ -8,7 +8,7 @@
     'fake-news': {
       title: 'Fake News Detection using Bi-RNN',
       meta: 'Machine Learning · NLP · IEEE RMKMATE 2025',
-      image: '/assets/fake news.jpg',
+      image: './assets/fake news.jpg',
       alt: 'Fake News Detection using Bidirectional RNN',
       description:
         'Developed a standalone Bidirectional Recurrent Neural Network (Bi-RNN) using TensorFlow and Python to detect and classify misinformation on the Indian Fake News dataset. Benchmarked directly against a multilayer perceptron (MLP) architecture to evaluate sequential context advantages.',
@@ -28,7 +28,7 @@
     vlc: {
       title: 'Visible Light Communication',
       meta: 'IoT & Communication · Optical Wireless · Arduino',
-      image: '/assets/light.jpg',
+      image: './assets/light.jpg',
       alt: 'Visible Light Communication hardware prototype',
       description:
         'Implemented an optical wireless communication system using visible light modulation to transmit real-time text and audio signals between transmitter and receiver hardware, demonstrating practical Li-Fi style short-range data links.',
@@ -48,7 +48,7 @@
     'can-metro': {
       title: 'CAN-Based Metro Light Control',
       meta: 'Electronics Engineering · CAN Protocol · Embedded C++',
-      image: '/assets/Project Pictures .jpg',
+      image: './assets/Project Pictures .jpg',
       alt: 'CAN-Based Metro Light Control hardware prototype',
       description:
         'Designed and implemented an intelligent lighting control architecture for metro environments communicating over the Controller Area Network (CAN) protocol, featuring automated brightness adjustment and energy-saving control logic.',
